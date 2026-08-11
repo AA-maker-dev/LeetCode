@@ -23,6 +23,7 @@ LeetCode/
 ├── 1617-stone-game-iv/
 ├── 1685-stone-game-v/
 ├── 1788-stone-game-vi/
+├── 3236-smallest-missing-integer-greater-than-sequential-prefix-sum/
 ├── 3584-find-the-lexicographically-smallest-valid-sequence/
 ├── 3626-smallest-divisible-digit-product-i/
 ├── 3635-smallest-divisible-digit-product-ii/
