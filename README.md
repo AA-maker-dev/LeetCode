@@ -33,6 +33,7 @@ LeetCode/
 ├── 3635-smallest-divisible-digit-product-ii/
 ├── 3684-substring-matching-pattern/
 ├── 4-median-of-two-sorted-arrays/
+├── 4033-longest-subsequence-with-non-zero-bitwise-xor/
 ├── 44-wildcard-matching/
 ├── 5-longest-palindromic-substring/
 ├── 6-zigzag-conversion/
