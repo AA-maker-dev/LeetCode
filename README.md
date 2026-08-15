@@ -21,6 +21,7 @@ LeetCode/
 ├── 12-integer-to-roman/
 ├── 1240-stone-game-ii/
 ├── 13-roman-to-integer/
+├── 14-longest-common-prefix/
 ├── 1522-stone-game-iii/
 ├── 1617-stone-game-iv/
 ├── 1685-stone-game-v/
