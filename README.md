@@ -26,6 +26,7 @@ LeetCode/
 ├── 1617-stone-game-iv/
 ├── 1685-stone-game-v/
 ├── 1788-stone-game-vi/
+├── 2156-stone-game-ix/
 ├── 2319-longest-substring-of-one-repeating-character/
 ├── 3225-length-of-longest-subarray-with-at-most-k-frequency/
 ├── 3236-smallest-missing-integer-greater-than-sequential-prefix-sum/
