@@ -12,7 +12,7 @@ A collection of my **LeetCode** solutions in **C++**, automatically synchronized
 ## 📂 Repository Structure
 
 <!-- TREE_START -->
-`
+```
 LeetCode/
 ├── 0001-two-sum/
 ├── 0002-add-two-numbers/
@@ -54,7 +54,8 @@ LeetCode/
 ├── 7-reverse-integer/
 ├── 8-string-to-integer-atoi/
 └── 9-PalindromeNumber/
-`
+```
+
 <!-- TREE_END -->
 
 ## 🛠 Topics Covered
