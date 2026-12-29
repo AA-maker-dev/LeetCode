@@ -12,49 +12,50 @@ A collection of my **LeetCode** solutions in **C++**, automatically synchronized
 ## 📂 Repository Structure
 
 <!-- TREE_START -->
-`
+```
 LeetCode/
-├── 0001-two-sum/
-├── 0002-add-two-numbers/
-├── 0003-longest-substring-without-repeating-characters/
-├── 10-regular-expression-matching/
+├── 1-TwoSum/
+├── 10-RegularExpressionMatching/
 ├── 11-ContainerWithMostWater/
 ├── 1140-StoneGameIi/
-├── 12-integer-to-roman/
+├── 12-IntegerToRoman/
 ├── 1224-MaximumEqualFrequency/
 ├── 125-ValidPalindrome/
-├── 13-roman-to-integer/
-├── 14-longest-common-prefix/
-├── 1522-stone-game-iii/
-├── 1617-stone-game-iv/
+├── 13-RomanToInteger/
+├── 14-LongestCommonPrefix/
+├── 1522-StoneGameIii/
+├── 1617-StoneGameIv/
 ├── 1647-MinimumDeletionsToMakeCharacterFrequenciesUnique/
-├── 1685-stone-game-v/
-├── 1788-stone-game-vi/
+├── 1685-StoneGameV/
+├── 1788-StoneGameVi/
 ├── 1877-MinimizeMaximumPairSumInArray/
+├── 2-AddTwoNumbers/
 ├── 20-ValidParentheses/
-├── 2156-stone-game-ix/
-├── 2319-longest-substring-of-one-repeating-character/
+├── 2156-StoneGameIx/
+├── 2319-LongestSubstringOfOneRepeatingCharacter/
 ├── 234-PalindromeLinkedList/
 ├── 2396-StrictlyPalindromicNumber/
 ├── 2423-RemoveLetterToEqualizeFrequency/
 ├── 2673-MakeCostsOfPathsEqualInABinaryTree/
+├── 3-LongestSubstringWithoutRepeatingCharacters/
 ├── 3035-MaximumPalindromesAfterOperations/
 ├── 3212-CountSubmatricesWithEqualFrequencyOfXAndY/
-├── 3225-length-of-longest-subarray-with-at-most-k-frequency/
-├── 3236-smallest-missing-integer-greater-than-sequential-prefix-sum/
-├── 3584-find-the-lexicographically-smallest-valid-sequence/
-├── 3626-smallest-divisible-digit-product-i/
-├── 3635-smallest-divisible-digit-product-ii/
-├── 3684-substring-matching-pattern/
-├── 4-median-of-two-sorted-arrays/
-├── 4033-longest-subsequence-with-non-zero-bitwise-xor/
-├── 44-wildcard-matching/
-├── 5-longest-palindromic-substring/
-├── 6-zigzag-conversion/
-├── 7-reverse-integer/
-├── 8-string-to-integer-atoi/
+├── 3225-LengthOfLongestSubarrayWithAtMostKFrequency/
+├── 3236-SmallestMissingIntegerGreaterThanSequentialPrefixSum/
+├── 3584-FindTheLexicographicallySmallestValidSequence/
+├── 3626-SmallestDivisibleDigitProductI/
+├── 3635-SmallestDivisibleDigitProductIi/
+├── 3684-SubstringMatchingPattern/
+├── 4-MedianOfTwoSortedArrays/
+├── 4033-LongestSubsequenceWithNonZeroBitwiseXor/
+├── 44-WildcardMatching/
+├── 5-LongestPalindromicSubstring/
+├── 6-ZigzagConversion/
+├── 7-ReverseInteger/
+├── 8-StringToIntegerAtoi/
 └── 9-PalindromeNumber/
-`
+```
+
 <!-- TREE_END -->
 
 ## 🛠 Topics Covered

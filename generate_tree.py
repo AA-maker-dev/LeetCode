@@ -25,7 +25,7 @@ for i, folder in enumerate(folders):
 
 tree += "```\n"
 
-readme = Path("README.md").read_text()
+readme = Path("README.md").read_text(encoding="utf-8")
 
 start = "<!-- TREE_START -->"
 end = "<!-- TREE_END -->"
@@ -33,6 +33,6 @@ end = "<!-- TREE_END -->"
 before = readme.split(start)[0] + start + "\n"
 after = "\n" + end + readme.split(end)[1]
 
-Path("README.md").write_text(before + tree + after)
+Path("README.md").write_text(before + tree + after, encoding="utf-8")
 
 print("README updated.")
