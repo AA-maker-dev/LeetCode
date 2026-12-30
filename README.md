@@ -31,6 +31,7 @@ LeetCode/
 ├── 1877-MinimizeMaximumPairSumInArray/
 ├── 2-AddTwoNumbers/
 ├── 20-ValidParentheses/
+├── 2053-KthDistinctStringinanArray/
 ├── 2156-StoneGameIx/
 ├── 2319-LongestSubstringOfOneRepeatingCharacter/
 ├── 234-PalindromeLinkedList/
